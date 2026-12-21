@@ -31,7 +31,7 @@ class Fumet < Formula
   def caveats
     <<~EOS
       Fumet is free for personal use and small companies (<= 5 employees AND <= EUR 2M revenue)
-      on single repositories. Larger organizations, Multi-Repo, Fumet Service, and OEM embedding
+      on single repositories. Larger organizations, Multi-Repo, Fumet Enterprise, and OEM embedding
       require a commercial license (licensing@fumet.dev).
 
       View full EULA offline:        fumet --eula
